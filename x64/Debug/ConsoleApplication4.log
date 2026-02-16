@@ -1,0 +1,11 @@
+﻿  The vcpkg manifest was disabled, but we found a manifest file in C:\Users\sense\source\repos\ConsoleApplication4\ConsoleApplication4\. You may want to enable vcpkg manifests in your properties page or pass /p:VcpkgEnableManifest=true to the msbuild invocation.
+  ConsoleApplication4.cpp
+C:\Users\sense\source\repos\ConsoleApplication4\ConsoleApplication4\Animation.h(37,27): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“ConsoleApplication4.cpp”)
+  
+C:\Users\sense\source\repos\ConsoleApplication4\ConsoleApplication4\Animation.h(47,27): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“ConsoleApplication4.cpp”)
+  
+  ConsoleApplication4.vcxproj -> C:\Users\sense\source\repos\ConsoleApplication4\x64\Debug\ConsoleApplication4.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

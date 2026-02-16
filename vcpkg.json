@@ -1,0 +1,12 @@
+{
+  "name": "consoleapplication4",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "glm",
+    "glfw3",
+    "nlohmann-json",
+    "glad",
+    "assimp",
+    "curl"
+  ]
+}
